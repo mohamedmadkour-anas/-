@@ -4,8 +4,7 @@ package.name = securityvault
 package.domain = org.vault
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,json
-version = 0.1
-requirements = python3,kivy,pillow,ffpyplayer
+requirements = python3==3.11.9,kivy,pillow
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET,READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE,READ_MEDIA_IMAGES,READ_MEDIA_VIDEO
@@ -14,7 +13,7 @@ android.minapi = 28
 android.ndk = 25b
 android.build_tools = 33.0.2
 android.accept_sdk_license = True
-android.archs = arm64-v8a, armeabi-v7a
+android.archs = arm64-v8a
 android.allow_backup = True
 
 [buildozer]
