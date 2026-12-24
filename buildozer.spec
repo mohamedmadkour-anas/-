@@ -4,6 +4,7 @@ package.name = securityvault
 package.domain = org.vault
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,json
+version = 1.0
 requirements = python3==3.11.9,kivy,pillow
 orientation = portrait
 fullscreen = 0
